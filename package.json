@@ -1,0 +1,20 @@
+{
+  "name": "lazy-load-videos",
+  "version": "1.0.0",
+  "description": "a plugin that allows videos to be lazy loaded",
+  "license": "ISC",
+  "author": "allison lautz",
+  "type": "commonjs",
+  "scripts": {
+    "build": "npm run build:js && npm run build:css",
+    "build:js": "esbuild assets/src/js/*.js --bundle --minify --outdir=assets/dist/js",
+    "build:css": "sass assets/src/styles:assets/dist/styles --style=compressed --no-source-map",
+    "watch": "npm run watch:js & npm run watch:css",
+    "watch:js": "esbuild assets/src/js/*.js --bundle --minify --outdir=assets/dist/js --watch",
+    "watch:css": "sass assets/src/styles:assets/dist/styles --style=compressed --no-source-map --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "sass": "^1.87.0"
+  }
+}

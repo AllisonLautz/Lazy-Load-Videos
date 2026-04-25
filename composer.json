@@ -1,0 +1,22 @@
+{
+	"name": "llv/composer",
+	"description": "Composer file for Lazy Load Videos plugin",
+	"keywords": [],
+	"type": "composer",
+	"license": "GPL-2.0+",
+	"homepage": "https://llv.ddev.site",
+	"authors": [
+		{
+			"name": "Allison Lautz",
+			"homepage": "https://llv.ddev.site",
+			"role": "Developer"
+		}
+	],
+	"require": {},
+	"autoload": {
+		"psr-4": {
+			"LLV\\": "inc/classes"
+		},
+		"files": []
+	}
+}

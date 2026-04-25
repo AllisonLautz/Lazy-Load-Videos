@@ -1,0 +1,35 @@
+.wp-block-embed.is-type-video {
+	&[style*="background"] {
+		iframe {
+			opacity: 0;
+		}
+		figcaption {
+			margin-bottom: 0;
+			background-color: white;
+		}
+	}
+	&.is-style-media-text {
+		&:has(figcaption) {
+			border: none;
+			.wp-block-embed__wrapper {
+				border: 1px solid black;
+				border-radius: 8px;
+			}
+		}
+	}
+	&.has-text-align-center {
+		figcaption {
+			text-align: center;
+		}
+	}
+	&.has-text-align-left {
+		figcaption {
+			text-align: left;
+		}
+	}
+	&.has-text-align-right {
+		figcaption {
+			text-align: right;
+		}
+	}
+}
